@@ -1,6 +1,6 @@
-# AIDirector_Guard_Intruder
+# Guards vs Intruder
 
-AIDirector_Guard_Intruder is a stealth gameplay prototype where the player infiltrates a secured facility and reaches a final objective while avoiding coordinated guard AI.
+Guards vs Intruder is a stealth gameplay prototype where the player infiltrates a secured facility and reaches a final objective while avoiding coordinated guard AI.
 
 The project focuses on systemic AI behavior, combining multi-agent coordination with a dynamic AI Director that controls global gameplay pressure.
 
@@ -9,20 +9,21 @@ The project focuses on systemic AI behavior, combining multi-agent coordination 
 ## Core Features
 
 ### Guard AI System
-- Two enemy archetypes: Patrol and Elite units
-- Patrol units handle local navigation and area surveillance
-- Elite units coordinate responses, reinforce key areas, and intercept predicted player paths
-- Shared awareness system for threat escalation and communication between agents
+- Two NPC classes: regular guards and elite units
+- Guards patrol the facility and monitor the environment
+- Elite units coordinate responses, reinforce key areas, and intercept predicted player movement
+- Awareness and alert system for threat escalation and inter-agent communication
+- Custom cone-based perception system (narrow, wide, and rear detection angles) implemented using 3D vector math
+- Event-driven multi-agent communication system for threat propagation
+- Data-driven AI parameters for tuning behavior
 
 ---
 
 ### AI Director System
 - Global tension system driving gameplay pacing
-- Dynamic adjustment of:
-  - Guard density
-  - Alertness level
-  - Aggression behavior
-- Reacts to player actions to shape encounter intensity
+- Controls guard behavior based on player activity and global threat level
+- At low tension, guards are assigned to patrol routes closer to the player
+- At high tension, nearby guards are reassigned to more distant patrol routes
 
 ---
 
@@ -31,28 +32,37 @@ The project focuses on systemic AI behavior, combining multi-agent coordination 
   - Patrol
   - Chase
   - Hunt
-- Transitions driven by:
-  - AI Perception
-  - Inter-agent communication
+- State transitions driven by:
+  - AI Perception events
+  - inter-agent communication
   - AI Director directives
-- Focus on systemic, non-scripted emergent behavior
+
+---
+
+## Player Interaction Model
+- The player can hide inside cabinets
+- The player can generate noise to attract guards to specific locations
 
 ---
 
 ## Design Goal
 
-To create a stealth experience where enemy coordination and global pressure adapt dynamically to player behavior, producing emergent gameplay rather than scripted encounters.
+## Design Goal
 
+To build a stealth AI system where guard behavior is driven by a global tension model and multi-agent coordination, creating dynamic and non-scripted responses to player actions.
 ---
 
-## Tech Notes
-- Unreal Engine AI framework
+## Tech Stack
+
+- Unreal Engine AI Framework
 - Behavior Trees
-- AI Perception system
-- Multi-agent coordination logic
+- AI Perception System
+- Event-driven multi-agent architecture
 - AI Director global state system
+- Custom perception logic using vector-based cone detection
 
 ---
 
 ## Status
-Prototype (in development / experimental AI systems)
+
+Prototype (in development)
