@@ -46,8 +46,8 @@ The project focuses on systemic AI behavior, combining multi-agent coordination 
 ---
 
 ## Design Goal
-
 To build a stealth AI system where guard behavior is driven by a global tension model and multi-agent coordination, creating dynamic and non-scripted responses to player actions.
+
 ---
 
 ## Tech Stack
