@@ -1,6 +1,6 @@
 # Guards vs Intruder
 
-Guards vs Intruder is a stealth gameplay prototype where the player infiltrates a secured facility and reaches a final objective while avoiding coordinated guard AI.
+Guards vs Intruder is a stealth gameplay prototype built in UE5.5 where the player infiltrates a secured facility and reaches a final objective while avoiding coordinated guard AI.
 
 The project focuses on systemic AI behavior, combining multi-agent coordination with a dynamic AI Director that controls global gameplay pressure.
 
